@@ -1,0 +1,48 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.jj/
+CLAUDE.md
+propter-bsky-kit/
+*.png
+*.tsbuildinfo
+# Root vitest config build artifacts
+vitest.config.js
+vitest.config.js.map
+vitest.config.d.ts
+vitest.config.d.ts.map
+vitest.workspace.js
+vitest.workspace.js.map
+vitest.workspace.d.ts
+vitest.workspace.d.ts.map
+# Package vitest config build artifacts
+packages/*/vitest.config.js
+packages/*/vitest.config.js.map
+packages/*/vitest.config.d.ts
+packages/*/vitest.config.d.ts.map
+entities.json
+mempalace.yaml
+
+# SPEC.html is rendered from SPEC.md — only the source belongs in git
+SPEC.html
+
+# Ad-hoc/debug scripts and outputs (one-off work, not repo content)
+_*.ts
+_*.mts
+_*.json
+_*.txt
+_*.csv
+_*.html
+_*.md
+_agent_outputs/
+_prompts/
+data/r*-outputs/
+data/round-outputs/
+
+# Logs
+*.log
+data/*.log
